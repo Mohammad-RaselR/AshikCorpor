@@ -1,0 +1,17 @@
+{
+  "name": "ASHIK ASSOCIATES",
+  "short_name": "ASHIK ASSOCIATES",
+  "description": "Software Engineering, Mobile Systems, and Technical Advisory. Incorporated in Bangladesh under Act XVIII of 1994.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#0B0B0B",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
