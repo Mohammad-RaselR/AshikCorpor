@@ -1,15 +1,11 @@
 /* ==========================================================================
-   ASHIK ASSOCIATES — Production Client Script (Vanilla ES6+)
-   Zero external runtime dependencies · Strict progressive enhancement
+   ASHIK ASSOCIATES — Real Estate & Property Advisory Client Script
+   Zero dependencies · Accessible progressive enhancement
    ========================================================================== */
 
 (function () {
   "use strict";
 
-  /**
-   * Central site configuration.
-   * Update `contactEmail` or `formEndpoint` before production deployment.
-   */
   const SITE_CONFIG = {
     companyName: "ASHIK ASSOCIATES",
     registrationNo: "C-187926/2022",
@@ -18,231 +14,127 @@
     issueDate: "15 May 2022",
     address: "53/1 West Jatrabari, Dhaka 1204, Bangladesh",
     contactEmail: "contact@ashikassociates.com",
-    formEndpoint: "" // Optional HTTPS endpoint (e.g., Formspree or API route)
+    formEndpoint: "" // Optional HTTPS endpoint (e.g., Formspree or backend API)
   };
 
   /* ------------------------------------------------------------------------
-     Domain Data: Capabilities & Delivery Methodology
+     4-Stage Acquisition & Joint-Venture Process Data
      ------------------------------------------------------------------------ */
-  const CAPABILITIES = [
+  const PROCESS_STAGES = [
     {
-      id: "mobile",
-      index: "01",
-      title: "Mobile & Cross-Platform Systems",
-      subtitle: "Production Android & iOS applications built for reliability.",
-      eyebrow: "CAPABILITY 01 / MOBILE ENGINEERING",
-      summary:
-        "End-to-end engineering of customer-facing and field-operations mobile software. Designed around deterministic state management, resilient offline caching, strict memory budgets, and compliant store distribution.",
-      deliverables: [
-        "Cross-platform iOS & Android codebases (Flutter / native bridges)",
-        "Offline-first local persistence and background synchronization",
-        "Biometric authentication, encrypted local storage & deep linking",
-        "Automated CI/CD signing and Google Play / App Store release pipelines"
-      ],
-      stack: [
-        "Flutter",
-        "Dart",
-        "Kotlin",
-        "Swift",
-        "SQLite / Drift",
-        "REST & WebSockets",
-        "Fastlane"
-      ],
-      cadence: "TYPICAL ENGAGEMENT: 8 – 16 WEEKS · MILESTONE DELIVERY"
-    },
-    {
-      id: "web",
-      index: "02",
-      title: "Web Platforms & API Engineering",
-      subtitle: "Structured web applications, internal portals & backend services.",
-      eyebrow: "CAPABILITY 02 / PLATFORM & API ARCHITECTURE",
-      summary:
-        "Maintainable web platforms and backend services engineered with clear domain boundaries, relational data integrity, and predictable latency under real operating load.",
-      deliverables: [
-        "Versioned RESTful & GraphQL API services with OpenAPI documentation",
-        "Role-based access control (RBAC) administrative dashboards",
-        "Relational schema design, migrations & query performance tuning",
-        "Audit logging, webhook reliability & external partner integrations"
-      ],
-      stack: [
-        "TypeScript",
-        "Node.js",
-        "Python",
-        "PostgreSQL",
-        "Redis",
-        "HTML5 / CSS3",
-        "Docker & Linux"
-      ],
-      cadence: "TYPICAL ENGAGEMENT: 6 – 14 WEEKS · FIXED OR PHASED SCOPE"
-    },
-    {
-      id: "operations",
-      index: "03",
-      title: "Enterprise Operations & Commerce Tooling",
-      subtitle: "Digitizing inventory, billing, dispatch & reconciliation workflows.",
-      eyebrow: "CAPABILITY 03 / OPERATIONAL DIGITIZATION",
-      summary:
-        "Custom operational software replacing fragmented spreadsheets and manual ledgers for distribution networks, service firms, and commercial operators across Bangladesh and regional markets.",
-      deliverables: [
-        "Multi-branch inventory, stock transfer & supplier ledger modules",
-        "Automated invoicing, VAT/tax calculation rules & receipt generation",
-        "Local payment gateway integration and settlement reconciliation",
-        "Exportable statutory financial reports (PDF, CSV & XLSX)"
-      ],
-      stack: [
-        "PostgreSQL",
-        "Flutter Web/Mobile",
-        "REST APIs",
-        "Payment Gateways",
-        "PDF Generation",
-        "Scheduled Workers"
-      ],
-      cadence: "TYPICAL ENGAGEMENT: 10 – 20 WEEKS · PHASED ROLLOUT"
-    },
-    {
-      id: "advisory",
-      index: "04",
-      title: "Technical Advisory & Codebase Audits",
-      subtitle: "Architecture review, remediation & release readiness.",
-      eyebrow: "CAPABILITY 04 / ADVISORY & REMEDIATION",
-      summary:
-        "Independent technical inspection for organizations inheriting stalled codebases, preparing for commercial scale, or aligning software systems with institutional security and operational requirements.",
-      deliverables: [
-        "Full-stack architecture audit & dependency risk assessment",
-        "Database bottleneck profiling and crash-rate stabilization",
-        "Deployment automation, staging parity & backup verification",
-        "Engineering documentation, handover runbooks & team mentoring"
-      ],
-      stack: [
-        "Static Analysis",
-        "Load Testing",
-        "OWASP Verification",
-        "PostgreSQL Explain",
-        "GitHub Actions",
-        "Observability"
-      ],
-      cadence: "TYPICAL ENGAGEMENT: 2 – 4 WEEKS AUDIT · ONGOING RETAINER"
-    }
-  ];
-
-  const METHODOLOGY_PHASES = [
-    {
-      id: "specification",
-      num: "Phase 01",
-      name: "Specification",
-      title: "Operational Discovery & Technical Specification",
+      id: "title-audit",
+      num: "Stage 01",
+      name: "Title & Legal Audit",
+      title: "Land Verification & Statutory Title Due Diligence",
       copy:
-        "Every engagement begins by mapping actual operational rules, user roles, edge cases, and failure modes before writing application code. Scope boundaries and acceptance criteria are documented in plain language.",
+        "Every residential, commercial, or joint-venture mandate begins with an exhaustive legal review of ownership history to protect buyers and landowners from boundary or mutation disputes.",
       checkpoints: [
         {
           code: "01.A",
-          text: "Stakeholder workflow mapping and constraint identification"
+          text: "CS, SA, RS, and City Jorip / BS khatiyan chain-of-title verification"
         },
         {
           code: "01.B",
-          text: "Canonical data model & entity-relationship blueprint"
+          text: "Non-encumbrance (NEC), mutation, and up-to-date Khajna tax clearance"
         },
         {
           code: "01.C",
-          text: "Fixed milestone schedule with explicit non-goals and assumptions"
+          text: "On-site physical boundary survey and road-access width validation"
         }
       ],
-      artifacts: [
-        { name: "System Requirements Specification", format: "Markdown / PDF" },
-        { name: "Entity-Relationship Schema", format: "SQL / Diagram" },
-        { name: "API Contract Draft", format: "OpenAPI 3.1" },
-        { name: "Milestone Acceptance Ledger", format: "Signed Scope" }
+      documents: [
+        { name: "Chain of Title & Via-Deed Dossier", tag: "Legal Vetting" },
+        { name: "Up-to-Date Mutation & DCR Record", tag: "AC Land" },
+        { name: "Topographic & Soil Investigation", tag: "Sub-Soil Report" },
+        { name: "Joint-Venture Sharing Term Sheet", tag: "Draft Agreement" }
       ]
     },
     {
-      id: "architecture",
-      num: "Phase 02",
-      name: "Architecture",
-      title: "System Design & Interface Prototyping",
+      id: "planning",
+      num: "Stage 02",
+      name: "Design & Approvals",
+      title: "Architectural Planning & RAJUK Statutory Clearance",
       copy:
-        "We establish infrastructure boundaries, authentication models, and interface wireframes early so critical trade-offs—such as offline synchronization or payment idempotency—are verified before full buildout.",
+        "We coordinate licensed structural engineers and architects to maximize natural ventilation, FAR efficiency, setback compliance, and utility provisions in alignment with Dhaka building codes.",
       checkpoints: [
         {
           code: "02.A",
-          text: "Authentication, session security & permission matrix design"
+          text: "BNBC-compliant structural frame and earthquake-resistant foundation design"
         },
         {
           code: "02.B",
-          text: "Wireframe verification covering edge states and empty/error views"
+          text: "RAJUK layout approval, Fire Service clearance, and environmental NOCs"
         },
         {
           code: "02.C",
-          text: "Automated staging environment & CI build pipeline initialization"
+          text: "Transparent floor-area schedule with exact net-to-gross efficiency"
         }
       ],
-      artifacts: [
-        { name: "Architecture Decision Records", format: "ADR Docs" },
-        { name: "RBAC Permission Matrix", format: "Specification" },
-        { name: "UI Component Inventory", format: "Interactive Spec" },
-        { name: "Staging Pipeline", format: "Automated CI" }
+      documents: [
+        { name: "RAJUK Approved Architectural Plan", tag: "Statutory Permit" },
+        { name: "Structural & MEP Working Drawings", tag: "BNBC Standard" },
+        { name: "Schedule of Finishes & Materials", tag: "Buyer Annex" },
+        { name: "Utility Connection Blueprints", tag: "DESCO / WASA / Gas" }
       ]
     },
     {
-      id: "implementation",
-      num: "Phase 03",
-      name: "Implementation & QA",
-      title: "Incremental Engineering & Verification",
+      id: "construction",
+      num: "Stage 03",
+      name: "Construction & QA",
+      title: "Supervised Structural Execution & Quality Inspection",
       copy:
-        "Code is delivered in inspectable two-week increments deployed directly to staging. Critical business logic—billing calculations, state transitions, and access checks—is backed by automated tests.",
+        "Site supervision emphasizes material authenticity—certified deformed rebar, batch-tested concrete cylinders, waterproofing integrity, and scheduled progress reporting to landowners and buyers.",
       checkpoints: [
         {
           code: "03.A",
-          text: "Strict code review, linting & static type verification on every merge"
+          text: "Batch-wise compressive strength cylinder testing (BUET / accredited labs)"
         },
         {
           code: "03.B",
-          text: "Unit & integration test coverage on financial and permission flows"
+          text: "Multi-layer damp-proofing on basements, wet areas, and rooftop slabs"
         },
         {
           code: "03.C",
-          text: "Cross-device viewport, accessibility & low-bandwidth field testing"
+          text: "Milestone-linked payment schedule verified against site inspection logs"
         }
       ],
-      artifacts: [
-        { name: "Version-Controlled Repository", format: "Clean Git History" },
-        { name: "Automated Test Report", format: "CI Verification" },
-        { name: "Bi-Weekly Staging Builds", format: "Live Preview" },
-        { name: "Security Checklist Review", format: "OWASP Baseline" }
+      documents: [
+        { name: "Concrete Cube & Steel Test Certificates", tag: "Lab Verified" },
+        { name: "Bi-Monthly Site Progress Reports", tag: "Partner Update" },
+        { name: "MEP Pressure & Electrical Continuity Logs", tag: "QA Sign-Off" },
+        { name: "Milestone Billing Statements", tag: "Accounts" }
       ]
     },
     {
-      id: "stewardship",
-      num: "Phase 04",
-      name: "Release & Stewardship",
-      title: "Production Cutover, Handover & Continuity",
+      id: "handover",
+      num: "Stage 04",
+      name: "Handover & Stewardship",
+      title: "Deed Registration, Handover & Property Management",
       copy:
-        "Launch is treated as an engineering operation—not an abrupt handoff. We verify database backups, monitor early telemetry, deliver operator runbooks, and remain available for structured long-term stewardship.",
+        "Upon completion, we oversee sub-registry deed execution, apartment owner association formation, and optional leasing or facility upkeep for non-resident and institutional owners.",
       checkpoints: [
         {
           code: "04.A",
-          text: "Zero-downtime release checklist, SSL/DNS audit & backup restore test"
+          text: "Joint pre-handover snag inspection and utility meter commissioning"
         },
         {
           code: "04.B",
-          text: "Structured logging, error alerting & uptime probes active on day one"
+          text: "Saf Kabala deed registration & undivided proportionate land transfer"
         },
         {
           code: "04.C",
-          text: "Complete source ownership transfer & operator training session"
+          text: "Optional tenant placement, rent collection & preventive maintenance"
         }
       ],
-      artifacts: [
-        { name: "Production Operations Runbook", format: "Documentation" },
-        { name: "Disaster Recovery & Backup Plan", format: "Verified Procedure" },
-        { name: "Source & Credential Custody Pack", format: "Client Owned" },
-        { name: "Post-Launch Stabilization Window", format: "SLA Support" }
+      documents: [
+        { name: "Registered Saf Kabala Deed Pack", tag: "Sub-Registry" },
+        { name: "As-Built MEP & Warranty Manuals", tag: "Owner Pack" },
+        { name: "Possession & Key Handover Certificate", tag: "Signed Ledger" },
+        { name: "Rental & Facility Management Mandate", tag: "Optional SLA" }
       ]
     }
   ];
 
-  /* ------------------------------------------------------------------------
-     Utility Helpers
-     ------------------------------------------------------------------------ */
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) =>
     Array.from(scope.querySelectorAll(selector));
@@ -282,51 +174,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     1. Monochrome Polarity Switcher (Light / Dark)
-     ------------------------------------------------------------------------ */
-  function initThemeToggle() {
-    const toggleBtn = $("#theme-toggle");
-    const themeLabel = $("#theme-label");
-    const root = document.documentElement;
-    const STORAGE_KEY = "aa-monochrome-polarity";
-
-    function applyTheme(theme) {
-      if (theme === "dark") {
-        root.setAttribute("data-theme", "dark");
-        if (toggleBtn) toggleBtn.setAttribute("aria-pressed", "true");
-        if (themeLabel) themeLabel.textContent = "POLARITY: DARK";
-      } else {
-        root.removeAttribute("data-theme");
-        if (toggleBtn) toggleBtn.setAttribute("aria-pressed", "false");
-        if (themeLabel) themeLabel.textContent = "POLARITY: LIGHT";
-      }
-    }
-
-    let saved = null;
-    try {
-      saved = window.localStorage.getItem(STORAGE_KEY);
-    } catch (_e) {
-      saved = null;
-    }
-
-    applyTheme(saved === "dark" ? "dark" : "light");
-
-    if (toggleBtn) {
-      toggleBtn.addEventListener("click", () => {
-        const next =
-          root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-        applyTheme(next);
-        try {
-          window.localStorage.setItem(STORAGE_KEY, next);
-        } catch (_e) {
-          /* Ignore storage unavailability */
-        }
-      });
-    }
-  }
-
-  /* ------------------------------------------------------------------------
-     2. Live Dhaka Standard Time Clock (Asia/Dhaka, UTC+6)
+     1. Live Dhaka Standard Time Clock
      ------------------------------------------------------------------------ */
   function initDhakaClock() {
     const clockNodes = $$("[data-dhaka-clock]");
@@ -352,7 +200,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Mobile Navigation Drawer
+     2. Mobile Navigation Drawer
      ------------------------------------------------------------------------ */
   function initMobileDrawer() {
     const openBtn = $("#menu-toggle");
@@ -398,163 +246,187 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Interactive Capabilities Ledger
+     3. Portfolio Filter & Direct Property Inquiry Pre-fill
      ------------------------------------------------------------------------ */
-  function initCapabilitiesLedger() {
-    const tabList = $("#capabilities-tablist");
-    const panel = $("#capability-detail-panel");
-    if (!tabList || !panel) return;
+  function initPortfolioFilter() {
+    const filterButtons = $$("[data-filter]");
+    const cards = $$(".property-card");
+    const countLabel = $("#portfolio-count");
+    if (!filterButtons.length || !cards.length) return;
 
-    const tabs = $$("[data-capability-id]", tabList);
+    function applyFilter(category) {
+      let visibleCount = 0;
 
-    function renderCapability(id) {
-      const cap =
-        CAPABILITIES.find((item) => item.id === id) || CAPABILITIES[0];
-
-      tabs.forEach((tab) => {
-        const active = tab.getAttribute("data-capability-id") === cap.id;
-        tab.classList.toggle("is-active", active);
-        tab.setAttribute("aria-selected", active ? "true" : "false");
-        tab.setAttribute("tabindex", active ? "0" : "-1");
+      cards.forEach((card) => {
+        const cardCat = card.getAttribute("data-category");
+        const matches = category === "all" || cardCat === category;
+        card.classList.toggle("is-hidden", !matches);
+        if (matches) visibleCount += 1;
       });
 
-      const deliverableMarkup = cap.deliverables
-        .map((item) => `<li>${escapeHtml(item)}</li>`)
-        .join("");
+      filterButtons.forEach((btn) => {
+        const active = btn.getAttribute("data-filter") === category;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
 
-      const stackMarkup = cap.stack
-        .map((tech) => `<span class="stack-tag">${escapeHtml(tech)}</span>`)
-        .join("");
-
-      panel.innerHTML = `
-        <div>
-          <div class="capability-detail-head">
-            <span class="eyebrow">${escapeHtml(cap.eyebrow)}</span>
-            <h3 class="capability-detail-title">${escapeHtml(cap.title)}</h3>
-            <p class="capability-detail-desc">${escapeHtml(cap.summary)}</p>
-          </div>
-        </div>
-        <div class="capability-specs">
-          <div>
-            <h4 class="spec-block-label">Core Deliverables</h4>
-            <ul class="spec-list">${deliverableMarkup}</ul>
-          </div>
-          <div>
-            <h4 class="spec-block-label">Primary Stack &amp; Standards</h4>
-            <div class="stack-tags">${stackMarkup}</div>
-          </div>
-        </div>
-        <div class="capability-detail-foot">
-          <span class="delivery-meta">${escapeHtml(cap.cadence)}</span>
-          <a class="btn btn-secondary" href="#contact" data-prefill-scope="${escapeHtml(cap.title)}">
-            Discuss This Scope
-            <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5"/>
-            </svg>
-          </a>
-        </div>
-      `;
-
-      const scopeBtn = $("[data-prefill-scope]", panel);
-      if (scopeBtn) {
-        scopeBtn.addEventListener("click", () => {
-          const select = $("#inquiry-scope");
-          if (select) {
-            const match = Array.from(select.options).find(
-              (opt) => opt.value === cap.id
-            );
-            if (match) select.value = cap.id;
-          }
-        });
+      if (countLabel) {
+        countLabel.textContent = `SHOWING ${visibleCount} OF ${cards.length} PROFILES`;
       }
     }
 
-    tabs.forEach((tab, idx) => {
-      tab.addEventListener("click", () => {
-        renderCapability(tab.getAttribute("data-capability-id"));
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        applyFilter(btn.getAttribute("data-filter"));
       });
+    });
 
-      tab.addEventListener("keydown", (event) => {
-        let nextIndex = null;
-        if (event.key === "ArrowDown" || event.key === "ArrowRight") {
-          nextIndex = (idx + 1) % tabs.length;
-        } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
-          nextIndex = (idx - 1 + tabs.length) % tabs.length;
-        } else if (event.key === "Home") {
-          nextIndex = 0;
-        } else if (event.key === "End") {
-          nextIndex = tabs.length - 1;
+    $$("[data-inquire-property]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const propertyName = btn.getAttribute("data-inquire-property") || "";
+        const category = btn.getAttribute("data-inquire-scope") || "";
+        const scopeSelect = $("#inquiry-scope");
+        const briefField = $("#inquiry-brief");
+
+        if (scopeSelect && category) {
+          scopeSelect.value = category;
         }
-        if (nextIndex !== null) {
-          event.preventDefault();
-          const target = tabs[nextIndex];
-          target.focus();
-          renderCapability(target.getAttribute("data-capability-id"));
+        if (briefField && propertyName) {
+          briefField.value = `Interested in details, floor schedule, and site visit availability for: ${propertyName}.`;
         }
       });
     });
 
-    renderCapability(CAPABILITIES[0].id);
+    applyFilter("all");
   }
 
   /* ------------------------------------------------------------------------
-     5. Interactive Methodology Stepper
+     4. Property Installment & Rental Yield Estimator (BDT)
      ------------------------------------------------------------------------ */
-  function initMethodologyStepper() {
-    const tabList = $("#methodology-tablist");
-    const panel = $("#methodology-panel");
+  function initPropertyEstimator() {
+    const priceInput = $("#calc-price");
+    const downInput = $("#calc-down");
+    const yearsInput = $("#calc-years");
+    const rateInput = $("#calc-rate");
+    const yieldInput = $("#calc-yield");
+
+    if (!priceInput || !downInput || !yearsInput || !rateInput || !yieldInput) {
+      return;
+    }
+
+    const bdtFormatter = new Intl.NumberFormat("en-IN", {
+      maximumFractionDigits: 0
+    });
+
+    function formatBdtCompact(amountBdt) {
+      if (amountBdt >= 10000000) {
+        return `BDT ${(amountBdt / 10000000).toFixed(2)} Cr`;
+      }
+      if (amountBdt >= 100000) {
+        return `BDT ${(amountBdt / 100000).toFixed(2)} Lakh`;
+      }
+      return `BDT ${bdtFormatter.format(Math.round(amountBdt))}`;
+    }
+
+    function recalculate() {
+      const priceLakh = Number(priceInput.value);
+      const priceBdt = priceLakh * 100000;
+      const downPct = Number(downInput.value);
+      const years = Number(yearsInput.value);
+      const annualRate = Number(rateInput.value);
+      const rentalYieldPct = Number(yieldInput.value);
+
+      const downAmount = priceBdt * (downPct / 100);
+      const principal = priceBdt - downAmount;
+      const months = years * 12;
+      const monthlyRate = annualRate / 12 / 100;
+
+      let emi = 0;
+      if (monthlyRate === 0) {
+        emi = principal / months;
+      } else {
+        const factor = Math.pow(1 + monthlyRate, months);
+        emi = (principal * monthlyRate * factor) / (factor - 1);
+      }
+
+      const annualRent = priceBdt * (rentalYieldPct / 100);
+      const monthlyRent = annualRent / 12;
+
+      $("#val-price").textContent = formatBdtCompact(priceBdt);
+      $("#val-down").textContent = `${downPct}%`;
+      $("#val-years").textContent = `${years} Years (${months} mo)`;
+      $("#val-rate").textContent = `${annualRate.toFixed(1)}% p.a.`;
+      $("#val-yield").textContent = `${rentalYieldPct.toFixed(1)}% p.a.`;
+
+      $("#out-emi").textContent = `BDT ${bdtFormatter.format(Math.round(emi))} / mo`;
+      $("#out-down-amount").textContent = formatBdtCompact(downAmount);
+      $("#out-principal").textContent = formatBdtCompact(principal);
+      $("#out-monthly-rent").textContent = `BDT ${bdtFormatter.format(Math.round(monthlyRent))} / mo`;
+      $("#out-annual-rent").textContent = formatBdtCompact(annualRent);
+    }
+
+    [priceInput, downInput, yearsInput, rateInput, yieldInput].forEach((input) => {
+      input.addEventListener("input", recalculate);
+    });
+
+    recalculate();
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Acquisition & Joint-Venture Process Stepper
+     ------------------------------------------------------------------------ */
+  function initProcessStepper() {
+    const tabList = $("#process-tablist");
+    const panel = $("#process-panel");
     if (!tabList || !panel) return;
 
-    const tabs = $$("[data-phase-id]", tabList);
+    const tabs = $$("[data-stage-id]", tabList);
 
-    function renderPhase(id) {
-      const phase =
-        METHODOLOGY_PHASES.find((item) => item.id === id) ||
-        METHODOLOGY_PHASES[0];
+    function renderStage(id) {
+      const stage =
+        PROCESS_STAGES.find((item) => item.id === id) || PROCESS_STAGES[0];
 
       tabs.forEach((tab) => {
-        const active = tab.getAttribute("data-phase-id") === phase.id;
+        const active = tab.getAttribute("data-stage-id") === stage.id;
         tab.classList.toggle("is-active", active);
         tab.setAttribute("aria-selected", active ? "true" : "false");
         tab.setAttribute("tabindex", active ? "0" : "-1");
       });
 
-      const checkpointsHtml = phase.checkpoints
+      const checkpointsHtml = stage.checkpoints
         .map(
           (cp) =>
-            `<li><code>${escapeHtml(cp.code)}</code><span>${escapeHtml(cp.text)}</span></li>`
+            `<li><span class="checklist-code">${escapeHtml(cp.code)}</span><span>${escapeHtml(cp.text)}</span></li>`
         )
         .join("");
 
-      const artifactsHtml = phase.artifacts
+      const docsHtml = stage.documents
         .map(
-          (art) =>
-            `<li><span>${escapeHtml(art.name)}</span><span class="artifact-format">${escapeHtml(art.format)}</span></li>`
+          (doc) =>
+            `<li><span>${escapeHtml(doc.name)}</span><span class="docs-tag">${escapeHtml(doc.tag)}</span></li>`
         )
         .join("");
 
       panel.innerHTML = `
         <div>
-          <span class="eyebrow">${escapeHtml(phase.num)}</span>
-          <h3 class="phase-panel-title">${escapeHtml(phase.title)}</h3>
-          <p class="phase-panel-copy">${escapeHtml(phase.copy)}</p>
-          <ul class="phase-checkpoints">${checkpointsHtml}</ul>
+          <span class="eyebrow">${escapeHtml(stage.num)}</span>
+          <h3 class="process-panel-title">${escapeHtml(stage.title)}</h3>
+          <p class="process-panel-copy">${escapeHtml(stage.copy)}</p>
+          <ul class="checklist">${checkpointsHtml}</ul>
         </div>
-        <div class="artifact-box">
+        <div class="docs-box">
           <div>
-            <h4 class="spec-block-label">Verified Phase Artifacts</h4>
-            <ul class="artifact-list">${artifactsHtml}</ul>
+            <span class="spec-label">Key Stage Documentation</span>
+            <ul class="docs-list">${docsHtml}</ul>
           </div>
-          <div class="delivery-meta">
-            ALL ARTIFACTS ARCHIVED IN VERSIONED CLIENT REPOSITORIES
-          </div>
+          <span class="spec-label">VERIFIED AT REGISTERED OFFICE · DHAKA 1204</span>
         </div>
       `;
     }
 
     tabs.forEach((tab, idx) => {
       tab.addEventListener("click", () => {
-        renderPhase(tab.getAttribute("data-phase-id"));
+        renderStage(tab.getAttribute("data-stage-id"));
       });
 
       tab.addEventListener("keydown", (event) => {
@@ -568,36 +440,16 @@
           event.preventDefault();
           const target = tabs[nextIndex];
           target.focus();
-          renderPhase(target.getAttribute("data-phase-id"));
+          renderStage(target.getAttribute("data-stage-id"));
         }
       });
     });
 
-    renderPhase(METHODOLOGY_PHASES[0].id);
+    renderStage(PROCESS_STAGES[0].id);
   }
 
   /* ------------------------------------------------------------------------
-     6. Representative System Architectures Accordion
-     ------------------------------------------------------------------------ */
-  function initArchitectureAccordions() {
-    const items = $$(".arch-item");
-    if (!items.length) return;
-
-    items.forEach((item) => {
-      const btn = $(".arch-summary", item);
-      const icon = $(".arch-toggle-icon", item);
-      if (!btn) return;
-
-      btn.addEventListener("click", () => {
-        const isOpen = item.classList.toggle("is-open");
-        btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
-        if (icon) icon.textContent = isOpen ? "−" : "+";
-      });
-    });
-  }
-
-  /* ------------------------------------------------------------------------
-     7. Statutory Record Modal (Governance Section)
+     6. Statutory Record Modal
      ------------------------------------------------------------------------ */
   function initStatutoryModal() {
     const openBtn = $("#open-statutory-modal");
@@ -629,15 +481,11 @@
     closeBtn.addEventListener("click", closeModal);
 
     if (printBtn) {
-      printBtn.addEventListener("click", () => {
-        window.print();
-      });
+      printBtn.addEventListener("click", () => window.print());
     }
 
     backdrop.addEventListener("click", (event) => {
-      if (event.target === backdrop) {
-        closeModal();
-      }
+      if (event.target === backdrop) closeModal();
     });
 
     document.addEventListener("keydown", (event) => {
@@ -648,16 +496,14 @@
   }
 
   /* ------------------------------------------------------------------------
-     8. Copy Actions (Address, Email, Registration No.)
+     7. Copy Helpers
      ------------------------------------------------------------------------ */
   function initCopyButtons() {
     $$("[data-copy]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const value = btn.getAttribute("data-copy");
         const label = btn.getAttribute("data-copy-label") || "Copied";
-        if (value) {
-          copyText(value, label);
-        }
+        if (value) copyText(value, label);
       });
     });
 
@@ -668,7 +514,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     9. Project Inquiry Form Validation & Submission Handler
+     8. Real Estate Consultation & Site Visit Form
      ------------------------------------------------------------------------ */
   function initInquiryForm() {
     const form = $("#inquiry-form");
@@ -705,34 +551,31 @@
       let valid = true;
       const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-      const nameVal = fields.name.value.trim();
-      if (nameVal.length < 2) {
+      if (fields.name.value.trim().length < 2) {
         setFieldError(fields.name, "Please enter your full name.");
         valid = false;
       } else {
         setFieldError(fields.name, "");
       }
 
-      const emailVal = fields.email.value.trim();
-      if (!emailPattern.test(emailVal)) {
-        setFieldError(fields.email, "Please enter a valid work email address.");
+      if (!emailPattern.test(fields.email.value.trim())) {
+        setFieldError(fields.email, "Please enter a valid email address.");
         valid = false;
       } else {
         setFieldError(fields.email, "");
       }
 
       if (!fields.scope.value) {
-        setFieldError(fields.scope, "Please select an engagement scope.");
+        setFieldError(fields.scope, "Please select an inquiry type.");
         valid = false;
       } else {
         setFieldError(fields.scope, "");
       }
 
-      const briefVal = fields.brief.value.trim();
-      if (briefVal.length < 20) {
+      if (fields.brief.value.trim().length < 15) {
         setFieldError(
           fields.brief,
-          "Provide at least 20 characters describing your system requirements."
+          "Please share a brief note (at least 15 characters) about your property or land requirement."
         );
         valid = false;
       } else {
@@ -742,7 +585,7 @@
       if (!fields.consent.checked) {
         setFieldError(
           fields.consent,
-          "Please acknowledge the Privacy Policy before continuing."
+          "Please acknowledge our Privacy Policy to proceed."
         );
         valid = false;
       } else {
@@ -754,21 +597,16 @@
 
     Object.values(fields).forEach((el) => {
       if (!el || el === fields.honeypot) return;
-      const eventName = el.type === "checkbox" || el.tagName === "SELECT" ? "change" : "input";
-      el.addEventListener(eventName, () => {
-        if (el.getAttribute("aria-invalid") === "true") {
-          validate();
-        }
+      const evt = el.type === "checkbox" || el.tagName === "SELECT" ? "change" : "input";
+      el.addEventListener(evt, () => {
+        if (el.getAttribute("aria-invalid") === "true") validate();
       });
     });
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
 
-      // Silent trap for automated bots
-      if (fields.honeypot && fields.honeypot.value.trim() !== "") {
-        return;
-      }
+      if (fields.honeypot && fields.honeypot.value.trim() !== "") return;
 
       if (!validate()) {
         const firstInvalid = $("[aria-invalid='true']", form);
@@ -776,15 +614,15 @@
         return;
       }
 
-      const selectedScopeLabel =
+      const scopeText =
         fields.scope.options[fields.scope.selectedIndex]?.text ||
         fields.scope.value;
 
       const payload = {
         name: fields.name.value.trim(),
-        organization: fields.organization.value.trim() || "Not specified",
+        organization: fields.organization.value.trim() || "Individual Buyer / Landowner",
         email: fields.email.value.trim(),
-        scope: selectedScopeLabel,
+        scope: scopeText,
         brief: fields.brief.value.trim(),
         submittedAt: new Date().toISOString()
       };
@@ -792,8 +630,8 @@
       const formattedBrief = [
         `TO: ${SITE_CONFIG.companyName} (${SITE_CONFIG.contactEmail})`,
         `FROM: ${payload.name} <${payload.email}>`,
-        `ORGANIZATION: ${payload.organization}`,
-        `ENGAGEMENT SCOPE: ${payload.scope}`,
+        `ENTITY / PROFILE: ${payload.organization}`,
+        `INQUIRY TYPE: ${payload.scope}`,
         `---`,
         payload.brief
       ].join("\n");
@@ -802,11 +640,11 @@
         const submitBtn = $("button[type='submit']", form);
         if (submitBtn) {
           submitBtn.disabled = true;
-          submitBtn.textContent = "TRANSMITTING...";
+          submitBtn.textContent = "SUBMITTING...";
         }
 
         try {
-          const response = await fetch(SITE_CONFIG.formEndpoint, {
+          const resp = await fetch(SITE_CONFIG.formEndpoint, {
             method: "POST",
             headers: {
               "Content-Type": "application/json",
@@ -814,11 +652,7 @@
             },
             body: JSON.stringify(payload)
           });
-
-          if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
-          }
-
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
           showResult(formattedBrief, payload, true);
           form.reset();
         } catch (_err) {
@@ -826,7 +660,7 @@
         } finally {
           if (submitBtn) {
             submitBtn.disabled = false;
-            submitBtn.textContent = "PREPARE INQUIRY BRIEF";
+            submitBtn.textContent = "REQUEST CONSULTATION BRIEF";
           }
         }
       } else {
@@ -836,18 +670,17 @@
 
     function showResult(formattedBrief, payload, sentViaApi) {
       if (!resultBox || !previewPre) return;
-      const heading = $(".form-result-title", resultBox);
-      if (heading) {
-        heading.textContent = sentViaApi
+      const titleEl = $(".form-result-title", resultBox);
+      if (titleEl) {
+        titleEl.textContent = sentViaApi
           ? "INQUIRY DISPATCHED TO ASHIK ASSOCIATES"
-          : "STRUCTURED INQUIRY BRIEF PREPARED — READY TO DISPATCH";
+          : "CONSULTATION BRIEF PREPARED — READY TO SEND";
       }
-
       previewPre.textContent = formattedBrief;
 
       if (mailtoLink) {
         const subject = encodeURIComponent(
-          `[Project Inquiry] ${payload.scope} — ${payload.organization}`
+          `[Property Inquiry] ${payload.scope} — ${payload.name}`
         );
         const body = encodeURIComponent(formattedBrief);
         mailtoLink.setAttribute(
@@ -858,7 +691,7 @@
 
       if (copyBriefBtn) {
         copyBriefBtn.onclick = () => {
-          copyText(formattedBrief, "Inquiry brief copied to clipboard");
+          copyText(formattedBrief, "Consultation brief copied to clipboard");
         };
       }
 
@@ -868,7 +701,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     10. Navigation Scrollspy
+     9. Navigation Scrollspy
      ------------------------------------------------------------------------ */
   function initScrollSpy() {
     const navLinks = $$(".primary-nav .nav-link[href^='#']");
@@ -886,15 +719,12 @@
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             navLinks.forEach((l) => l.classList.remove("is-active"));
-            const activeLink = sectionMap.get(entry.target);
-            if (activeLink) activeLink.classList.add("is-active");
+            const active = sectionMap.get(entry.target);
+            if (active) active.classList.add("is-active");
           }
         });
       },
-      {
-        rootMargin: "-35% 0px -55% 0px",
-        threshold: 0
-      }
+      { rootMargin: "-35% 0px -55% 0px", threshold: 0 }
     );
 
     sectionMap.forEach((_link, section) => observer.observe(section));
@@ -909,20 +739,15 @@
       .replace(/'/g, "&#39;");
   }
 
-  /* ------------------------------------------------------------------------
-     Bootstrap
-     ------------------------------------------------------------------------ */
   document.addEventListener("DOMContentLoaded", () => {
-    initThemeToggle();
     initDhakaClock();
     initMobileDrawer();
-    initCapabilitiesLedger();
-    initMethodologyStepper();
-    initArchitectureAccordions();
+    initPortfolioFilter();
+    initPropertyEstimator();
+    initProcessStepper();
     initStatutoryModal();
     initCopyButtons();
     initInquiryForm();
     initScrollSpy();
   });
 })();
-

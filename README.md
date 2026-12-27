@@ -1,21 +1,17 @@
-# ASHIK ASSOCIATES — Corporate Website
+# ASHIK ASSOCIATES — Real Estate & Property Advisory Website
 
-Static production website for **ASHIK ASSOCIATES**, incorporated under the Companies Act (Act XVIII) of 1994 (`Reg. No. C-187926/2022`), located at `53/1 West Jatrabari, Dhaka 1204, Bangladesh`.
+Static production website for **ASHIK ASSOCIATES**, incorporated under the Companies Act (Act XVIII) of 1994 (`Reg. No. C-187926/2022`), headquartered at `53/1 West Jatrabari, Dhaka 1204, Bangladesh`.
 
-## Structure
+## Files
 
-- `index.html` — Primary corporate overview, capabilities ledger, methodology stepper, representative system architectures, statutory registration table, and project inquiry interface.
+- `index.html` — Primary corporate showcase, real estate service pillars, filterable property portfolio, interactive BDT installment & yield estimator, 4-stage land/JV verification stepper, statutory registration ledger, and consultation brief form.
 - `privacy.html` — Corporate privacy policy.
-- `terms.html` — Website terms of use and engagement principles.
-- `styles/main.css` — Strict monochrome design system (light/dark polarity, responsive grid, print styles).
-- `scripts/main.js` — Vanilla ES6+ interactivity (theme toggle, Dhaka BST clock, interactive capabilities/methodology tabs, statutory modal, accessible form validation & brief preparation).
-- `assets/` — Monochrome geometric SVG favicon and brand mark.
+- `terms.html` — Terms of use and property disclosures.
+- `styles/main.css` — Deep Emerald, Warm Limestone Ivory, and Heritage Brass design system with responsive breakpoints and print stylesheet.
+- `scripts/main.js` — Vanilla ES6+ interactivity (portfolio category filter, BDT EMI/yield calculator, 4-stage process stepper, statutory modal, Dhaka BST clock, inquiry validation & brief preparation).
+- `assets/` — Emerald & gold architectural SVG brand mark and favicon.
 
-## Pre-Deployment Configuration
+## Pre-Deployment Checklist
 
-1. Update `SITE_CONFIG.contactEmail` (and optionally `SITE_CONFIG.formEndpoint` for direct HTTPS form delivery) in `scripts/main.js`.
-2. Update the placeholder email inside `index.html`, `privacy.html`, and `terms.html` fallback links if deploying under a different domain.
-3. Update `sitemap.xml` URLs with your production domain.
-
-# AshikCorpor
-# AshikCorpor
+1. Update `SITE_CONFIG.contactEmail` (and optionally `SITE_CONFIG.formEndpoint`) inside `scripts/main.js` and the fallback links across the HTML files.
+2. Replace domain placeholders inside `sitemap.xml` before publishing.

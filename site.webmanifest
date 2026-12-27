@@ -1,11 +1,11 @@
 {
-  "name": "ASHIK ASSOCIATES",
+  "name": "ASHIK ASSOCIATES — Real Estate & Property Advisory",
   "short_name": "ASHIK ASSOCIATES",
-  "description": "Software Engineering, Mobile Systems, and Technical Advisory. Incorporated in Bangladesh under Act XVIII of 1994.",
+  "description": "Residential & commercial real estate development, land joint ventures, and property advisory in Dhaka, Bangladesh.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAFAFA",
-  "theme_color": "#0B0B0B",
+  "background_color": "#FBF9F5",
+  "theme_color": "#0B2520",
   "icons": [
     {
       "src": "assets/favicon.svg",
@@ -14,4 +14,3 @@
     }
   ]
 }
-
